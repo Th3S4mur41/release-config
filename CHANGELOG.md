@@ -1,3 +1,5 @@
+## [2.0.5](https://github.com/Th3S4mur41/release-config/compare/v2.0.4...v2.0.5) (2026-11-30)
+
 ## [2.0.4](https://github.com/Th3S4mur41/release-config/compare/v2.0.3...v2.0.4) (2023-04-21)
 
 
