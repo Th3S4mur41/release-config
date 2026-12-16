@@ -11,6 +11,9 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -22,6 +25,9 @@ jobs:
 
   lint-pr:
     name: '▶️ actions'
+    permissions:
+      contents: read
+      pull-requests: write
     uses: ./.github/workflows/lint-pr.yml
 
   lint-code:
